@@ -13,12 +13,36 @@ body {
   text-align: center;
   justify-content: center;
   align-items: center;
-  width: 100vw;
-  height: 100vh;
+  width: 100dvw;
+  max-width: 100dvw;
+  height: 100dvh;
+  max-height: 100dvh;
   overflow: hidden;
   background: rgb(39, 36, 36);
   color: rgb(0, 252, 13);
   gap: 16px;
+}
+@media (orientation: landscape) and (max-height: 520px) {
+  body {
+    flex-direction: row; /* coloca os times lado a lado em vez de empilhar */
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 6px 12px;
+    font-size: 0.85rem;
+  }
+
+  #player1Score,
+  #player2Score {
+    font-size: clamp(2.5rem, 16dvh, 4.5rem);
+    line-height: 1;
+    margin: 0;
+  }
+
+  input,
+  button {
+    font-size: 0.8rem;
+    padding: 4px 8px;
+  }
 }
 
 .view {
@@ -182,7 +206,6 @@ body {
   padding: 0.3em 0.5em;
   background-color: rgb(3, 3, 3);
   margin: 0.3em 24px;
-
   font-weight: bolder;
   font-size: 18px;
   border: none;
