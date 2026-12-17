@@ -1,0 +1,237 @@
+@font-face {
+  font-family: "orbitron";
+  src: url(./fonts/Orbitron/Orbitron-VariableFont_wght.ttf) format("truetype");
+}
+
+* {
+  font-family: "orbitron";
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background: rgb(39, 36, 36);
+  color: rgb(0, 252, 13);
+  gap: 16px;
+}
+
+.view {
+  width: 4em;
+  font-size: 9em;
+  align-items: center;
+}
+
+.btns {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.controls {
+}
+
+.btnCounter button {
+  padding: 0.7em 2.7em;
+  background-color: rgb(3, 3, 3);
+  margin-top: 0.3em;
+  color: rgb(0, 252, 13);
+  font-weight: bolder;
+  font-size: 22px;
+  border: none;
+  border-radius: 0.3em;
+}
+.btnCounter button:hover#up {
+  padding: 0.7em 2.7em;
+  background-color: rgb(63, 61, 61);
+  margin-top: 0.3em;
+  color: rgb(0, 252, 13);
+  border: 1px solid rgb(0, 252, 13);
+  font-weight: bolder;
+  font-size: 22px;
+  border-radius: 0.3em;
+}
+.btnCounter button#down {
+  color: rgb(225, 13, 4);
+}
+.btnCounter button:hover#down {
+  padding: 0.7em 2.7em;
+  background-color: rgb(63, 61, 61);
+  margin-top: 0.3em;
+  color: rgb(225, 13, 4);
+  border: 1px solid rgb(225, 13, 4);
+  font-weight: bolder;
+  font-size: 22px;
+  border-radius: 0.3em;
+}
+
+.toolsBar {
+  padding: 0.7em 2.7em;
+}
+.toolsBar button {
+  padding: 0.7em 2.7em;
+  background-color: rgb(3, 3, 3);
+  color: rgb(0, 252, 13);
+  font-size: 14px;
+}
+/* estilo do timer */
+.btnTimer button {
+  padding: 0.5em 2.7em;
+  background-color: rgb(3, 3, 3);
+  margin-top: 0.3em;
+  color: rgb(0, 252, 13);
+  font-weight: bolder;
+  font-size: 14px;
+  border: none;
+  border-radius: 0.3em;
+  width: 10em;
+}
+
+.btnTimer button:hover {
+  padding: 0.5em 2.7em;
+  background-color: rgb(68, 68, 68);
+  margin-top: 0.3em;
+  color: rgb(0, 252, 13);
+  border: 1px solid rgb(0, 252, 13);
+  font-weight: bolder;
+  font-size: 14px;
+  border-radius: 0.3em;
+  width: 10em;
+}
+.btnTimer button:hover#stop {
+  padding: 0.5em 2.7em;
+  background-color: rgb(68, 68, 68);
+  margin-top: 0.3em;
+  color: rgb(227, 252, 4);
+  border: 1px solid rgb(227, 252, 4);
+  font-weight: bolder;
+  font-size: 14px;
+  border-radius: 0.3em;
+  width: 10em;
+}
+.btnTimer button:hover#reset {
+  padding: 0.5em 2.7em;
+  background-color: rgb(68, 68, 68);
+  margin-top: 0.3em;
+  color: rgb(225, 13, 4);
+  border: 1px solid rgb(225, 13, 4);
+  font-weight: bolder;
+  font-size: 14px;
+  border-radius: 0.3em;
+  width: 10em;
+}
+
+.timerDiv {
+  width: 50em;
+  height: 12em;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  border: 7px solid;
+  border-radius: 20px;
+}
+.viewTime {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40em;
+  height: 9em;
+  align-items: center;
+}
+.viewTime span {
+  font-size: 5em;
+}
+.time {
+  margin: 0.2em;
+  width: 4em;
+  font-size: 6em;
+}
+/* placar */
+.inputs {
+  display: inline-flex;
+  text-align: center;
+  align-items: center;
+}
+.inputs input {
+  text-align: center;
+  background-color: transparent;
+  font-size: 1.3em;
+  margin: 1em;
+  border-bottom: none;
+  border-bottom: 1px solid;
+  letter-spacing: 0.2em;
+}
+.inputs input::placeholder {
+  text-align: center;
+  color: whitesmoke;
+}
+.green {
+  color: rgb(0, 252, 13);
+}
+
+.red {
+  text-align: center;
+  color: rgb(252, 0, 13);
+}
+
+.btnScoreboard button {
+  padding: 0.3em 0.5em;
+  background-color: rgb(3, 3, 3);
+  margin: 0.3em 24px;
+
+  font-weight: bolder;
+  font-size: 18px;
+  border: none;
+  border-radius: 0.3em;
+}
+.plus {
+  color: rgb(0, 252, 13);
+}
+.minus {
+  color: rgb(252, 0, 13);
+}
+.btnScoreboard button:hover {
+  padding: 0.3em 0.5em;
+  background-color: rgb(68, 68, 68);
+}
+.red {
+  color: rgb(252, 0, 13);
+}
+
+.scoreDiv {
+  width: 50em;
+  height: 16em;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  border: 7px solid;
+  border-radius: 20px;
+}
+.row {
+  display: flex;
+  width: 50em;
+  height: 16em;
+  align-items: center;
+}
+.btnReset {
+  background: rgb(3, 3, 3);
+  color: whitesmoke;
+  width: 2em;
+  height: 2em;
+  border-radius: 50%;
+  font-size: larger;
+}
+.btnReset:hover {
+  background: rgb(39, 36, 36);
+  color: rgb(255, 0, 0);
+  border-color: red;
+  width: 2em;
+  height: 2em;
+  border-radius: 50%;
+  font-size: larger;
+}

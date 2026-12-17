@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-Br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Placar</title>
+    <script src="app.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="Controls">
+        <button id="ouvir">ouvir</button>
+        <button id="btnDisable">parar</button>
+        <button id="btnDisable" onclick="reset()">reset</button>
+    </div>
+    <div id="scoreArea" class="tool scoreDiv invisible">
+        <div class="inputs">
+            <input id='player1' type="text" placeholder="player1" class="green">
+            <input id='player2' type="text" placeholder="player2" class="red">
+        </div>
+        <div class="row">
+            <div class="btns btnScoreboard ">
+                <button id="player1" class="plus" onclick="incrementPlayer1()">+</button>
+                <button id="player1" class="minus" onclick="decrementPlayer1()">-</button>
+            </div>
+            <div id='player1Score' class="view">00</div><span style="font-size:2.3em ;">X</span>
+            <div id='player2Score' class="view red">00</div>
+            <div class="btns btnScoreboard">
+                <button id="player2" class="plus" onclick="incrementPlayer2()">+</button>
+                <button id="player2" class="minus" onclick="decrementPlayer2()">-</button>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
